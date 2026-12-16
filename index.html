@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de descuentos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header>
+            <h1>Sistema de descuentos</h1>
+            <p>Calculadora de descuentos de una tienda</p>
+        </header>
+
+        <section class="formulario">
+
+            <label for="importe">Importe de la compra:</label>
+
+            <input
+                type="number"
+                id="importe"
+                placeholder="Ejemplo: 2500"
+            >
+
+            <button id="btnCalcular">
+                Calcular descuento
+            </button>
+
+        </section>
+
+        <section class="resultados">
+
+            <h2>Resultado de la compra</h2>
+
+            <p>Importe original:
+                <span id="resultadoOriginal">$0.00</span>
+            </p>
+
+            <p>Descuento aplicado:
+                <span id="resultadoPorcentaje">0%</span>
+            </p>
+
+            <p>Cantidad descontada:
+                <span id="resultadoDescuento">$0.00</span>
+            </p>
+
+            <h3>Total a pagar:
+                <span id="resultadoTotal">$0.00</span>
+            </h3>
+
+            <p id="mensaje"></p>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
